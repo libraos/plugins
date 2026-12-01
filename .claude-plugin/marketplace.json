@@ -72,6 +72,25 @@
           "LICENSE"
         ]
       }
+    },
+    {
+      "name": "marketing",
+      "displayName": "Marketing",
+      "version": "1.2.0+libraos.1",
+      "description": "A LibraOS copy of Anthropic's Marketing plugin. Gives Claude Code and Codex agents skills to draft content, plan campaigns and email sequences, review copy against your brand voice, brief on competitors, audit SEO and report on performance. The skills need no connector; competitor briefs and SEO audits use web search. Each connector needs its own sign-in. In Codex, each replaces your server of the same name, and one not signed in shows a notice in new threads. Slack works in Claude Code only.",
+      "author": {
+        "name": "Anthropic"
+      },
+      "license": "Apache-2.0",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/libraos/plugins",
+        "path": "plugins/marketing",
+        "sha": "741d4f2751205b4143d8cfde3de6516ebb448e31"
+      },
+      "libraos": {
+        "reviewedAt": "2026-12-01"
+      }
     }
   ]
 }
